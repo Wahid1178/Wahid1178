@@ -4,16 +4,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0057B7,35:00C2FF,70:8A2BE2,100:FF2DAA&height=230&section=header&text=Hi%20There%2C%20I'm%20Wahid%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&fontAlignY=32&animation=fadeIn&desc=Smart%20City%20Information%20Systems%20%40%20Telkom%20University&descAlignY=52&descSize=17&descColor=e8e8ff" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=D4+Sistem+Informasi+Kota+Cerdas+%F0%9F%8F%99%EF%B8%8F;Cyber+Security+Enthusiast+%F0%9F%9B%A1%EF%B8%8F;Data+Science+%26+Machine+Learning+%F0%9F%A4%96;Laravel+%26+Android+Developer+%F0%9F%92%BB" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,45:0E7490,100:10B981&height=210&section=header&text=M%20Hidayat%20Nur%20Wahid&fontSize=38&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=Geoinformatics%20%7C%20Urban%20Digital%20Twins%20%7C%20Geospatial%20Software%20Engineering&descAlignY=57&descSize=16&descColor=E2F1F8" width="100%" alt="M Hidayat Nur Wahid Banner"/>
 
 <br>
 
-<img src="https://img.shields.io/badge/📍_Indonesia-8A2BE2?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://img.shields.io/github/followers/Wahid1178?label=Followers&style=for-the-badge&color=00C2FF&labelColor=0d1117"/>
-<img src="https://komarev.com/ghpvc/?username=Wahid1178&label=Profile+Views&color=FF2DAA&style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Status-Open_to_Collaborate-brightgreen?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Bandung%2C%20Indonesia-0B192C?style=flat-square&logo=openstreetmap&logoColor=10B981" alt="Location"/>
+<img src="https://img.shields.io/badge/D4%20Smart%20City%20Information%20Systems-0E7490?style=flat-square" alt="Major"/>
+<img src="https://img.shields.io/github/followers/Wahid1178?label=Followers&style=flat-square&color=10B981&labelColor=0B192C" alt="Followers"/>
+<img src="https://komarev.com/ghpvc/?username=Wahid1178&label=Profile+Views&color=0E7490&style=flat-square" alt="Profile Views"/>
+<img src="https://img.shields.io/badge/Status-Open_to_Research_%26_Collaboration-10B981?style=flat-square&labelColor=0B192C" alt="Status"/>
 
 </div>
 
@@ -21,22 +20,26 @@
 
 <table align="center" width="100%">
 <tr>
-<td width="30%" align="center">
+<td width="28%" align="center">
 
-<img src="https://github.com/Wahid1178.png" width="180" style="border-radius:50%; border:4px solid #00C2FF; box-shadow: 0 0 25px #8A2BE2;" alt="M Hidayat Nur Wahid"/>
+<img src="https://github.com/Wahid1178.png" width="165" style="border-radius:50%; border:3px solid #0E7490;" alt="M Hidayat Nur Wahid"/>
 
 </td>
-<td width="70%">
+<td width="72%">
 
 <p>
-  <a href="https://m-hidayat-nur-wahid-pv4h.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C2FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/m-hidayat-nur-wahid-570248181"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:mhidayatnw123@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/Wahid1178"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://m-hidayat-nur-wahid-pv4h.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B192C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/m-hidayat-nur-wahid-570248181"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:mhidayatnw123@gmail.com"><img src="https://img.shields.io/badge/Email-0E7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Wahid1178"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
 <p>
-Mahasiswa Smart City Information Systems yang senang membangun proyek nyata di persimpangan <b>enterprise architecture</b>, <b>machine learning</b>, dan <b>cyber security</b> — dari arsitektur TOGAF untuk kota pintar sampai aplikasi Laravel dan Android sehari-hari.
+Undergraduate student in <b>Smart City Information Systems (D4 / Applied Bachelor's)</b> at <b>Telkom University</b>, focusing on <b>Geoinformatics, 3D Urban Digital Twins, and Full-Stack WebGIS Engineering</b>. I build reproducible spatial data pipelines and web-based geospatial systems powered by open Earth Observation datasets, PostGIS, and Python.
+</p>
+
+<p>
+Currently serving as an <b>Embodied AI Research Intern</b> (CoE SMICS × Ziansing Technology) and <b>Teaching Assistant</b> for Web &amp; Mobile Programming, while preparing for postgraduate studies in <b>GIS, Earth Observation, and Geoinformatics</b> in Europe (2028 intake).
 </p>
 
 </td>
@@ -45,275 +48,128 @@ Mahasiswa Smart City Information Systems yang senang membangun proyek nyata di p
 
 <br>
 
+## 🌍 Research & Engineering Focus
 
-## 🎓 Education
-
-<div align="center">
-
-| | |
-|---|---|
-| 🏫 **University** | Telkom University |
-| 📖 **Program** | D4 Sistem Informasi Kota Cerdas *(Smart City Information Systems)* |
-| 📍 **Focus** | Smart City Systems, Information Systems, Software Engineering |
-
-</div>
+- **Urban Digital Twins & 3D Geospatial Modeling** — integrating open elevation, building footprints, and road networks for hyper-local city simulations
+- **Spatial Hydrology & Environmental Risk Analysis** — scenario-based rainfall/soil-moisture modeling and quantitative validation (ROC-AUC) using PostGIS and Python
+- **Geospatial Software Engineering** — designing clean RESTful spatial APIs, routing tools, and interactive WebGIS platforms (FastAPI, PostGIS, Leaflet, Laravel)
+- **Sensor-Driven Smart Cities (2027 Roadmap)** — bridging Geographic Information Systems (GIS), Internet of Things (IoT), and Computer Vision into dynamic urban monitoring pipelines
 
 <br>
 
-## 🧑‍💻 About Me
+## 🗺️ Featured Geospatial Projects
 
-```yaml
-name: M Hidayat Nur Wahid
-university: Telkom University
-major: D4 Sistem Informasi Kota Cerdas
-interests:
-  - Cyber Security
-  - Data Science & Machine Learning
-  - Web Development (Laravel)
-  - Android Development (Kotlin)
-currently_learning: "Offensive Security & Applied Machine Learning"
-philosophy: "Keep Learning, Keep Building, Keep Growing."
-```
-
-- 🏙️ Studying **Smart City Information Systems** at Telkom University — combining tech with urban problem-solving
-- 🛡️ Actively sharpening my skills in **Cyber Security** through hands-on labs on TryHackMe
-- 🤖 Exploring **AI & Machine Learning**, from classification to regression models
-- 🌐 Building full-stack **web applications** with Laravel & MySQL
-- 📱 Developing **Android apps** with Kotlin and Jetpack Compose
-- 🌱 I believe in learning by building — every concept I study ends up as a real project
-- 🔗 Portfolio: **[m-hidayat-nur-wahid-pv4h.vercel.app](https://m-hidayat-nur-wahid-pv4h.vercel.app/)**
-
-<br>
-
-## 🧰 Tech Stack
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<br>
-<img src="https://img.shields.io/badge/-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-<img src="https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white"/>
-<img src="https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<br>
-<img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
-
-</div>
-
-<br>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=Wahid1178&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&cache_seconds=1800"/>
-  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Wahid1178&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&cache_seconds=1800"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Wahid1178&theme=tokyonight&hide_border=true&background=0d1117"/>
-</div>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Wahid1178&theme=tokyo-night&hide_border=true&bg_color=0d1117"/>
-</div>
-
-<br>
-
-## 💬 Quote of the Moment
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=4000&pause=1500&color=00C2FF&center=true&vCenter=true&width=700&lines=%22Code+is+like+humor.+When+you+have+to+explain+it%2C+it's+bad.%22+-+Cory+House;%22The+best+error+message+is+the+one+that+never+shows+up.%22+-+Thomas+Fuchs;%22Talk+is+cheap.+Show+me+the+code.%22+-+Linus+Torvalds;%22Keep+Learning%2C+Keep+Building%2C+Keep+Growing.%22" alt="rotating quotes"/>
-</div>
-
-<br>
-
-## 📈 Metrics Dashboard
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Wahid1178/Wahid1178/main/metrics.svg" alt="metrics dashboard" width="100%"/>
-</div>
-
-<br>
-
-## 🧊 Contribution 3D
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Wahid1178/Wahid1178/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3d contribution graph" width="100%"/>
-</div>
-
-<br>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Wahid1178/Wahid1178/main/trophy.svg"/>
-</div>
-
-<br>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Wahid1178/Wahid1178/output/github-contribution-grid-snake.svg" alt="snake contribution graph" width="80%"/>
-</div>
-
-<details>
-<summary>📄 Cara mengaktifkan animasi ular ini (kalau belum ada)</summary>
-
-Buat file `.github/workflows/snake.yml` di repo `Wahid1178/Wahid1178`:
-
-```yaml
-name: generate snake animation
-on:
-  schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: dist/github-contribution-grid-snake.svg
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-  deploy:
-    needs: generate
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    steps:
-      - uses: actions/deploy-pages@v4
-```
-
-Setelah workflow jalan sekali, gambar di atas otomatis terisi.
-
-</details>
-
-<br>
-
-## 👾 Arcade Corner
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/pacman-contribution-graph.svg" width="100%">
-</picture>
-
-<sub>👻 Pac-Man menyusuri kontribusi harian — hari commit sangat banyak jadi power pellet yang bikin dia balik mengejar hantu</sub>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/breakout-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/breakout-contribution-graph.svg">
-  <img alt="breakout contribution graph" src="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/breakout-contribution-graph.svg" width="100%">
-</picture>
-
-<sub>🧱 Bola memantul menghancurkan kontribusi seperti Breakout</sub>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/galaga-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/galaga-contribution-graph.svg">
-  <img alt="galaga contribution graph" src="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/galaga-contribution-graph.svg" width="100%">
-</picture>
-
-<sub>🚀 Kapal tempur menembaki grid kontribusi ala Galaga</sub>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/bomberman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/bomberman-contribution-graph.svg">
-  <img alt="bomberman contribution graph" src="https://raw.githubusercontent.com/Wahid1178/Wahid1178/arcade-output/bomberman-contribution-graph.svg" width="100%">
-</picture>
-
-<sub>💣 Dua Bomberman meledakkan sel-sel kontribusi</sub>
-
-</div>
-
-<br>
-
-## 📜 Certifications & Learning Path
-
-<div align="center">
-
-| Certification | Provider | Focus Area |
+| Project | Highlights & Methodology | Core Stack |
 |---|---|---|
-| 🏅 Huawei ICT Academy | Huawei | ICT Fundamentals |
-| 🏅 Digital Talent Scholarship | Kominfo / Komdigi | Digital Skills |
-| 🏅 AI Awareness Certification | - | Artificial Intelligence |
-| 🏅 PPSDM Migas Cepu | - | Technical Training |
-| 🏅 TryHackMe Learning Path | TryHackMe | Cyber Security |
-| 🏅 Machine Learning Courses | - | Data Science / ML |
-
-</div>
+| **[Bojongsoang 3D Hydrology & Micro-Waste Digital Twin](https://github.com/Wahid1178/bojongsoang-3d-hydrology-digital-twin)** | Models **41,578 3D buildings** and **1,532 micro-alleys** in Bojongsoang District using **Copernicus DEM**, **Overture Maps**, and **OpenStreetMap**. Includes spatial SQL risk modeling (`01_spatial_risk_modeling.sql`), a FastAPI simulation backend (`risk_engine.py`) for rainfall and soil-moisture scenarios, and **ROC-AUC** scientific validation plots (300 DPI). | `Python` `FastAPI` `PostGIS` `PostgreSQL` `Copernicus DEM` `OSM` |
+| **[RuangPadang Smart City WebGIS](https://github.com/Wahid1178/RuangPadang)** | City-scale WebGIS platform for Padang integrating **spatial routing**, traffic congestion monitoring, tourism mapping, and public CCTV feeds. *(Ongoing refactoring: dataset curation, marker clustering, and repository cleanup.)* | `PHP` `Laravel` `Leaflet` `MySQL` `JavaScript` |
 
 <br>
 
-## 💼 Featured Projects
-
-<div align="center">
+## 🛠️ Additional Software & ML Projects
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| 🏙️ **Smart City System** | Information system concept aligned with my Smart City major | `PHP` `MySQL` |
-| 🌾 **Rice Monitoring ML** | ML system for rice quality classification & yield regression | `Python` `Scikit-learn` |
-| 🌐 **Laravel CRUD System** | Full-featured CRUD web application with clean architecture | `Laravel` `MySQL` |
-| 📱 **Android Mood App** | Mood-tracking Android app with modern declarative UI | `Kotlin` `Jetpack Compose` |
-| 🛡️ **Cyber Security Notes** | Documented write-ups and notes from TryHackMe rooms | `Markdown` |
-| 📊 **Data Science Dashboard** | Interactive dashboard for exploring and visualizing datasets | `Python` `Pandas` |
+| **Rice Monitoring ML** | Applied machine learning pipeline for rice quality classification and yield regression | `Python` `Scikit-learn` `Pandas` |
+| **Android Mood App** | Mobile mood-tracking application built with modern declarative Android UI | `Kotlin` `Jetpack Compose` |
+| **Smart City & Web Information Systems** | Full-stack web applications and database-backed CRUD systems supporting urban administration | `PHP` `Laravel` `MySQL` |
 
-</div>
-
-> 📌 See these live on [GitHub](https://github.com/Wahid1178) or explore my [portfolio website](https://m-hidayat-nur-wahid-pv4h.vercel.app/).
+> 📌 Full project list available on [GitHub](https://github.com/Wahid1178) and my [Portfolio Website](https://m-hidayat-nur-wahid-pv4h.vercel.app/).
 
 <br>
 
-## 🌎 Let's Connect
+## 🎓 Education & Experience
+
+| Period | Role / Program | Institution & Details |
+|---|---|---|
+| **Expected Mid-2028** | **D4 Smart City Information Systems** *(Applied Bachelor's equivalent)* | **Telkom University**, Bandung — Currently Semester 5. Upcoming Semester 6 coursework (Jan–May 2027): *Geographic Information Systems (GIS)*, *Internet of Things (IoT)*, and *Computer Vision*. |
+| **Until May 2027** | **Embodied AI Research Intern** | **CoE SMICS, Telkom University × Ziansing Technology (China)** — Robotics/AI data collection and annotation workflow under structured daily quality-validation standards (minimum 4 validated hours/day). |
+| **Current** | **Teaching Assistant** *(Asisten Praktikum)* | **Telkom University** — Assisting undergraduate lab sessions, code reviews, and debugging for *Web Programming* and *Mobile Programming Fundamentals*. |
+
+<br>
+
+## 🧰 Technical Stack
+
+**Geospatial & Earth Observation**  
+<img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS"/>
+<img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" alt="QGIS"/>
+<img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet"/>
+<img src="https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square" alt="GeoPandas"/>
+<img src="https://img.shields.io/badge/Rasterio-0E7490?style=flat-square" alt="Rasterio"/>
+<img src="https://img.shields.io/badge/NetworkX-1F4E79?style=flat-square" alt="NetworkX"/>
+<img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap"/>
+
+**Backend, Data & Machine Learning**  
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+
+**Frontend, Mobile & Languages**  
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+
+**Developer Tools & Environment**  
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+<img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio"/>
+
+<sub>Data sources used in projects: Copernicus DEM, Overture Maps, and OpenStreetMap.</sub>
+
+<br>
+
+## 📜 Certifications & Training
+
+| Certification / Program | Provider | Area |
+|---|---|---|
+| Huawei ICT Academy | Huawei | ICT Fundamentals |
+| Digital Talent Scholarship | Kominfo / Komdigi | Digital Skills |
+| Machine Learning Courses | — | Data Science & Machine Learning |
+| AI Awareness Certification | — | Artificial Intelligence |
+| Technical Training | PPSDM Migas Cepu | Technical Training |
+| TryHackMe Learning Path | TryHackMe | Security Fundamentals *(secondary)* |
+
+<br>
+
+## 📊 GitHub Activity
+
+<div align="center">
+  <img height="160" src="https://github-stats-extended.vercel.app/api?username=Wahid1178&show_icons=true&bg_color=0B192C&title_color=38BDF8&icon_color=10B981&text_color=E2E8F0&hide_border=true&count_private=true&cache_seconds=1800" alt="GitHub Stats"/>
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Wahid1178&layout=compact&bg_color=0B192C&title_color=38BDF8&text_color=E2E8F0&hide_border=true&cache_seconds=1800" alt="Top Languages"/>
+</div>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Wahid1178&bg_color=0B192C&color=38BDF8&line=10B981&point=E2E8F0&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+</div>
+
+<br>
+
+## 🌎 Connect
 
 <div align="center">
 
-<a href="https://m-hidayat-nur-wahid-pv4h.vercel.app/"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/m-hidayat-nur-wahid-570248181"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:mhidayatnw123@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Wahid1178"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+Open to **research collaborations, geospatial engineering discussions, and postgraduate opportunities** in Geoinformatics, Earth Observation, and Smart Cities.
+
+<br>
+
+<a href="https://m-hidayat-nur-wahid-pv4h.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B192C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/m-hidayat-nur-wahid-570248181"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:mhidayatnw123@gmail.com"><img src="https://img.shields.io/badge/mhidayatnw123%40gmail.com-0E7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
 <br>
 
-<div align="center">
-
-### 💡 *"Keep Learning, Keep Building, Keep Growing."*
-
-**Terima kasih sudah mampir!** Kalau ada proyek smart city, cyber security, atau ide kolaborasi lain, jangan ragu untuk menyapa 👋
-
-<sub>⭐ Kalau ada proyek di atas yang menarik buat kamu, jangan lupa mampir kasih star ya!</sub>
-
-</div>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2DAA,35:8A2BE2,70:00C2FF,100:0057B7&height=180&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,55:0E7490,100:0B192C&height=120&section=footer" width="100%" alt="Footer Banner"/>
